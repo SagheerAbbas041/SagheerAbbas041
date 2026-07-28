@@ -87,8 +87,8 @@ I work across the **MERN Stack** — building scalable, maintainable, and produc
 <br>
 
 <img 
-  alt="GitHub Contribution Snake Animation" 
-  src="https://raw.githubusercontent.com/SagheerAbbas041/SagheerAbbas041/output/github-contribution-grid-snake.svg"
+alt="GitHub Contribution Snake Animation"
+src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
 />
 
 <br/><br/>
