@@ -97,20 +97,11 @@ src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-gr
 
 ---
 
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Total%20Contributions-2.5k+-0A66C2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Current%20Streak-156%20days-1E90FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Longest%20Streak-1560%20days-003366?style=for-the-badge" />
-
-</div>
-
-
 ## Let’s connect
-**Good fit if you need:** typed TS products, Next/React UI, Express APIs, and engineering judgment on trade-offs (speed vs. debt vs. scope).
-- Portfolio: **[ubaid.me](https://ubaid.me/)**  
-- LinkedIn: **[linkedin.com/in/ubaidullah2305](https://www.linkedin.com/in/ubaidullah2305/)**  
-- Email: **ubaidullah2305@gmail.com**
+
+**Good fit if you need:** a MERN Stack Developer to build complete full-stack web applications — from responsive React.js frontends and reusable components to secure Node.js/Express.js APIs, optimized MongoDB databases, and production-ready solutions with a focus on quality, scalability, and long-term maintainability.
+
+- LinkedIn: **[linkedin.com/in/sagheerabbas041](https://www.linkedin.com/in/sagheerabbas041/)**  
+- Email: **sagheerabbas700@gmail.com**
+- GitHub: **https://github.com/SagheerAbbas041**
+- Instagram: **https://instagram.com/kh_sagheer_abbas**
