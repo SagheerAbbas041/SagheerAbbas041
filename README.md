@@ -81,11 +81,18 @@ I work across the **MERN Stack** — building scalable, maintainable, and produc
 ---
 
 <div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
+
+<h2>🐍 My GitHub Contributions 🐍</h2>
+
+<br>
+
+<img 
+  alt="GitHub Contribution Snake Animation" 
+  src="https://raw.githubusercontent.com/SagheerAbbas041/SagheerAbbas041/output/github-contribution-grid-snake.svg"
+/>
+
+<br/><br/>
+
 </div>
 
 ---
