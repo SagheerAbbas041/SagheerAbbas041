@@ -1,5 +1,3 @@
-<div align="center">
-
 # Sagheer Abbas
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=MERN+Stack+Developer" alt="Typing SVG" />
