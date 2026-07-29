@@ -1,5 +1,3 @@
-<div align="right">
-</div>
 <div align="center">
 
 # Sagheer Abbas
