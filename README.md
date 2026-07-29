@@ -1,3 +1,6 @@
+<div align="right">
+  <img src="https://img.shields.io/badge/Profile%20Views-9.5k-1E90FF?style=for-the-badge" />
+</div>
 <div align="center">
 # Sagheer Abbas
 
