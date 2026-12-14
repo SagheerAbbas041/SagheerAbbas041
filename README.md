@@ -1,105 +1,82 @@
 <div align="center">
-  
+
 # Sagheer Abbas
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=MERN+Stack+Developer" alt="Typing SVG" />
 
-**MERN Stack Developer · Pakistan**
+**MERN Stack Developer | Full-Stack Web Developer | Pakistan**
 
-Shipping **end-to-end** products: database design, APIs, performant UIs, and deployment-minded workflows.
+I build responsive web applications and practical full-stack solutions using **React, Node.js, Express, and MongoDB**. I enjoy turning ideas into clean, useful products and continuously improving my development skills.
 
-[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/sagheerabbas041/)
-[<img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:sagheerabbas700@gmail.com)
-[<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/SagheerAbbas041)
-[<img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />](https://instagram.com/kh_sagheer_abbas)
-[<img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" />](https://sagheer-abbas-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagheerabbas041/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sagheer-abbas-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagheerabbas700@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SagheerAbbas041)
 
 </div>
 
 ---
 
-## What I do
+## About Me
 
-I work across the **MERN Stack** — building scalable, maintainable, and production-ready web applications with modern frontend and backend technologies.
+- 💻 Focused on building full-stack web applications with the **MERN stack**.
+- ⚛️ Interested in React UI development, REST APIs, backend logic, and database design.
+- 🧰 Use Git and GitHub to manage and share development work.
+- 🌱 Continuously learning modern web technologies and improving problem-solving skills.
+- 🤝 Open to collaboration, learning opportunities, and entry-level software development roles.
 
-| Area | How I approach it |
-|------|-------------------|
-| **Frontend Development** | Building dynamic and responsive user interfaces using **React.js**, reusable components, React Hooks, Context API, Redux, Tailwind CSS, and modern UI practices focused on performance and user experience. |
-| **Backend Development** | Developing robust backend systems with **Node.js and Express.js**, creating RESTful APIs, implementing authentication/authorization, middleware, validation, error handling, and scalable server architectures. |
-| **Database Management** | Designing efficient data models and managing databases using **MongoDB**, Mongoose ODM, aggregation pipelines, indexing, and optimized queries for reliable application performance. |
-| **Full-Stack Integration** | Connecting frontend and backend applications through REST APIs, managing API states, handling asynchronous operations, and building complete end-to-end MERN applications. |
-| **Authentication & Security** | Implementing secure authentication systems using **JWT, bcrypt, cookies, role-based access control (RBAC)**, and best practices for protecting user data. |
-| **Development Tools** | Using **Git, GitHub, VS Code, Postman, npm, and modern development workflows** for efficient coding, testing, and collaboration. |
-| **Deployment & Scalability** | Deploying MERN applications using platforms like **Vercel, Netlify, Render, and cloud services**, while learning containerization with Docker for scalable deployments. |
-| **Code Quality** | Writing clean, reusable, and maintainable code with proper project structure, component architecture, API documentation, and scalable development practices. |
-
----
-
-## Tech stack
+## Tech Stack
 
 <div align="center">
 
-### 🚀 MERN Stack (Primary)
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,javascript,typescript" alt="MERN Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,redux,tailwind,vite" alt="Frontend technologies" />
 
-<br/>
+**Backend**
 
-### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
 
-<img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind,bootstrap,nextjs,vite" alt="Frontend Technologies" />
+**Databases**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase" alt="Database technologies" />
 
-### ⚙️ Backend Development
+**Tools**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,npm,postman" alt="Backend Technologies" />
-
-<br/>
-
-### 🗄️ Database & Data Management
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase" alt="Database Technologies" />
-
-<br/>
-
-### 🔐 Authentication & API Development
-
-<img src="https://skillicons.dev/icons?i=jwt,nodejs,express" alt="Authentication and APIs" />
-
-<br/>
-
-### 🛠️ Tools & Development Workflow
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux" alt="Development tools" />
 
 </div>
+
+## Featured Projects
+
+| Project | Repository |
+|---|---|
+| Hospital Management System | [View project](https://github.com/SagheerAbbas041/Hospital-Management-System) |
+| Movie Ticket Booking System | [View project](https://github.com/SagheerAbbas041/Movie-Ticket-Booking-System) |
+| Fast Food Inventory System | [View project](https://github.com/SagheerAbbas041/fast-food-inventory-system) |
+| Uber Clone | [View project](https://github.com/SagheerAbbas041/Uber-Clone) |
+| E-commerce Clone | [View project](https://github.com/SagheerAbbas041/E-commerce-Clone) |
+| Portfolio Website | [View project](https://github.com/SagheerAbbas041/Portfolio-Sagheer-Abbas) |
+
+## GitHub Contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+
+</div>
+
+## Let's Connect
+
+- **LinkedIn:** [linkedin.com/in/sagheerabbas041](https://www.linkedin.com/in/sagheerabbas041/)
+- **Portfolio:** [sagheer-abbas-portfolio.vercel.app](https://sagheer-abbas-portfolio.vercel.app/)
+- **Email:** [sagheerabbas700@gmail.com](mailto:sagheerabbas700@gmail.com)
+- **GitHub:** [@SagheerAbbas041](https://github.com/SagheerAbbas041)
 
 ---
 
 <div align="center">
 
-<h2>🐍 My GitHub Contributions 🐍</h2>
-
-<br>
-
-<img 
-alt="GitHub Contribution Snake Animation"
-src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
-/>
-
-<br/><br/>
+*Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
 
 </div>
-
----
-
-## Let’s connect
-
-**Good fit if you need:** a MERN Stack Developer to build complete full-stack web applications — from responsive React.js frontends and reusable components to secure Node.js/Express.js APIs, optimized MongoDB databases, and production-ready solutions with a focus on quality, scalability, and long-term maintainability.
-
-- LinkedIn: **[linkedin.com/in/sagheerabbas041](https://www.linkedin.com/in/sagheerabbas041/)**  
-- Email: **sagheerabbas700@gmail.com**
-- GitHub: **https://github.com/SagheerAbbas041**
-- Instagram: **https://instagram.com/kh_sagheer_abbas**
-- Portfolio: **https://sagheer-abbas-portfolio.vercel.app/**
